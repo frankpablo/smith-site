@@ -155,7 +155,7 @@ IN CONSTRUCTION
 
 | **Date**   | **Topic** | **Due** | **Issued** | **Notes** |
 |------------|-----------|---------|------------|-----------|
-| 12/14 | L26: Final Project Workshop + Code Review <br>Final Project Demonstration Day during LUNCH | FP4 | FP5: Final Deliverables (Due end of finals)	 |  |
+| 12/14 | L26: Final Project Workshop + Code Review <br>Final Project Demonstration Day during LUNCH | FP4 | FP5: Final Deliverables (Due end of finals)	 |  Demo day at CC Carroll Room  |
 
 # Finals
 
